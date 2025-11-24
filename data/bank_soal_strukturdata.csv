@@ -1,0 +1,51 @@
+id_soal,level,pertanyaan,opsi_a,opsi_b,opsi_c,opsi_d,kunci
+1,LOTS,Struktur data yang bersifat LIFO adalah,Queue,Stack,Linked List,Tree,Stack
+2,LOTS,Struktur data yang bersifat FIFO adalah,Stack,Queue,Heap,Graph,Queue
+3,LOTS,Operasi untuk menambah elemen pada stack disebut,push,pop,enqueue,dequeue,push
+4,LOTS,Operasi untuk menghapus elemen terdepan pada queue disebut,pop,push,dequeue,append,dequeue
+5,LOTS,Struktur data yang setiap elemen menunjuk ke elemen berikutnya disebut,Array,Linked List,Hash Table,Tree,Linked List
+6,LOTS,Struktur data yang paling sederhana untuk menyimpan data berindeks adalah,Graph,Tree,Array,Queue,Array
+7,LOTS,Struktur data yang sering digunakan untuk implementasi fungsi undo adalah,Queue,Heap,Stack,Graph,Stack
+8,LOTS,Pada linked list satu arah setiap node memiliki,dua pointer ke kiri dan kanan,satu pointer ke node berikutnya,satu pointer ke parent,empat pointer ke semua arah,satu pointer ke node berikutnya
+9,LOTS,Struktur data yang cocok untuk antrian cetak printer adalah,Stack,Queue,Set,Heap,Queue
+10,LOTS,Hash table menyimpan data dalam bentuk pasangan,key index,key value,value pointer,index pointer,key value
+11,LOTS,Kompleksitas waktu pencarian pada linear search terburuk adalah,Big O satu,Big O log n,Big O n,Big O n log n,Big O n
+12,LOTS,Kompleksitas waktu pencarian pada binary search pada array terurut adalah,Big O satu,Big O log n,Big O n,Big O n kuadrat,Big O log n
+13,LOTS,Struktur data yang digunakan untuk representasi hubungan antar simpul disebut,Array,Stack,Graph,Queue,Graph
+14,LOTS,Node yang tidak memiliki child pada tree disebut,Root,Internal node,Leaf,Parent,Leaf
+15,LOTS,Traversal inorder pada Binary Search Tree menghasilkan data dalam urutan,acak,menurun,menaik,zigzag,menaik
+16,LOTS,Struktur data yang umum digunakan untuk priority queue adalah,Array terurut,Stack,Binary heap,Linked list melingkar,Binary heap
+17,LOTS,Pada array statis ukuran array,berubah ubah,sama dengan nol,ditentukan di awal,tumbuh otomatis,ditentukan di awal
+18,LOTS,Pada doubly linked list setiap node memiliki,dua pointer,satu pointer,tiga pointer,empat pointer,dua pointer
+19,LOTS,Struktur data yang cocok untuk menyimpan riwayat halaman browser adalah,Heap,Stack,Queue,Tree,Stack
+20,LOTS,Algoritma sorting yang menggunakan pembagian list menjadi dua bagian lalu digabung kembali adalah,Bubble sort,Insertion sort,Merge sort,Selection sort,Merge sort
+21,HOTS,Mengapa penggunaan array tidak efisien untuk operasi sisip di posisi awal data,Beban memori terlalu besar,Harus menggeser banyak elemen,Butuh banyak pointer,Harus mengurutkan ulang data,Harus menggeser banyak elemen
+22,HOTS,Dalam aplikasi sistem operasi struktur data apa yang paling sesuai untuk mengatur proses siap jalan,Stack,Queue,Pohon biner,Hash map,Queue
+23,HOTS,Jika sebuah Binary Search Tree sering ditambah data terurut naik apa dampak terburuknya,Tree selalu seimbang,Tree menjadi mirip linked list,Waktu pencarian menjadi konstan,Root selalu berubah,Tree menjadi mirip linked list
+24,HOTS,Mengapa linked list lebih efisien daripada array untuk operasi sisip di tengah data,Karena ukuran tetap,Karena akses indeks cepat,Karena hanya pointer yang perlu diubah,Karena elemen selalu terurut,Karena hanya pointer yang perlu diubah
+25,HOTS,Pada aplikasi antrian tiket online struktur data apa yang paling tepat untuk mengelola urutan pelanggan,Stack,Queue,Heap,Tree,Queue
+26,HOTS,Jika load factor hash table terlalu tinggi apa efek utamanya pada performa,Pencarian selalu konstan,Terjadi banyak kolisi dan pencarian melambat,Memori terbuang,Tree menjadi seimbang,Terjadi banyak kolisi dan pencarian melambat
+27,HOTS,Mengapa binary search memerlukan data sudah terurut,Karena hanya bisa mencari di awal,Karena hanya bisa mencari di akhir,Karena membagi ruang pencarian menjadi dua bagian,Karena selalu menggunakan hash,Karena membagi ruang pencarian menjadi dua bagian
+28,HOTS,Dalam implementasi graph untuk peta jalan yang jarangnya jarang mana struktur yang lebih efisien,Adjacency matrix,Adjacency list,Array dua dimensi,Linked list tunggal,Adjacency list
+29,HOTS,Jika kita memerlukan operasi akses indeks sangat cepat dan ukuran data relatif stabil struktur data yang paling sesuai adalah,Linked list,Stack,Array,Tree,Array
+30,HOTS,Pada sistem rekomendasi jika kita ingin menyimpan hubungan pertemanan antar pengguna struktur data yang cocok adalah,Stack,Queue,Graph,Heap,Graph
+31,HOTS,Keuntungan utama penggunaan heap untuk priority queue dibanding array terurut adalah,Selalu stabil,Operasi insert dan delete lebih efisien,Memakai lebih sedikit memori,Tidak perlu perbandingan,Operasi insert dan delete lebih efisien
+32,HOTS,Jika kita ingin melakukan backtracking pada algoritma pencarian jalur struktur data yang paling umum dipakai adalah,Queue,Stack,Heap,Hash map,Stack
+33,HOTS,Alasan utama menggunakan tree dibanding array untuk menyimpan data hierarkis adalah,Akses indeks lebih cepat,Bisa menyimpan data duplikat,Bisa merepresentasikan hubungan parent child,Bisa diurutkan otomatis,Bisa merepresentasikan hubungan parent child
+34,HOTS,Dalam implementasi undo redo yang kompleks struktur data yang umum digunakan adalah,Dua buah queue,Dua buah stack,Satu heap dan satu stack,Graph,Dua buah stack
+35,HOTS,Jika kita butuh menyimpan data dengan kunci unik dan meminimalkan kolisi struktur data yang terbaik adalah,Linked list,Hash table,Stack,Tree,Hash table
+36,HOTS,Mengapa merge sort lebih cocok untuk mengurutkan data sangat besar di penyimpanan eksternal,Karena tidak stabil,Karena in place,Karena proses merge cocok dengan pembacaan blok data,Karena tidak memerlukan memori tambahan,Karena proses merge cocok dengan pembacaan blok data
+37,HOTS,Pada algoritma Dijkstra struktur data apa yang paling efisien untuk memilih simpul dengan jarak sementara terkecil,Queue biasa,Stack,Priority queue berbasis heap,Array tidak terurut,Priority queue berbasis heap
+38,HOTS,Jika sebuah stack diimplementasikan dengan array apa risiko utama ketika sering dilakukan push tanpa pemeriksaan,Underflow,Overflow,Fragmentasi memori,Deadlock,Overflow
+39,HOTS,Jika kita ingin menyimpan data berurutan yang sering ditambah di akhir namun jarang hapus di tengah struktur data yang sesuai adalah,Array dinamis,Linked list ganda,Graph,Binary tree,Array dinamis
+40,HOTS,Alasan utama menggunakan circular queue dibanding queue biasa dengan array adalah,Mengurangi penggunaan pointer,Menghindari kondisi antrian penuh palsu,Meningkatkan waktu akses indeks,Mengurangi kolisi, Menghindari kondisi antrian penuh palsu
+41,HOTS,Untuk meminimalkan tinggi tree dalam indeks database struktur data yang biasa digunakan adalah,Binary search tree,B tree,Stack,Linked list,B tree
+42,HOTS,Jika suatu algoritma perlu sering mencari elemen tetangga pada graph representasi yang lebih efisien adalah,Adjacency matrix,Adjacency list,Array tunggal,Heap,Adjacency list
+43,HOTS,Mengapa penggunaan recursive traversal pada tree besar perlu hati hati,Karena selalu lambat,Karena dapat menyebabkan stack overflow,Karena tidak bisa di debug,Karena mengubah struktur tree,Karena dapat menyebabkan stack overflow
+44,HOTS,Jika kita ingin menyimpan pasangan key value yang urut berdasarkan key struktur data yang lebih tepat adalah,Hash table,Queue,Map berbasis tree,Stack,Map berbasis tree
+45,HOTS,Dalam simulasi antrian banyak loket strategi penyimpanan paling cocok untuk setiap loket adalah,Satu stack per loket,Satu queue per loket,Satu heap per loket,Satu tree per loket,Satu queue per loket
+46,HOTS,Jika operasi pencarian mendominasi dan data sering diakses berdasarkan kunci terurut struktur data paling efisien adalah,Linked list tidak terurut,Binary search tree seimbang,Queue,Stack,Binary search tree seimbang
+47,HOTS,Dalam implementasi editor teks struktur data yang efisien untuk operasi sisip dan hapus di tengah adalah,Array statis,Gap buffer atau linked list,Queue,Stack,Gap buffer atau linked list
+48,HOTS,Jika kita ingin mendeteksi siklus pada graph tak berarah struktur data tambahan yang umum dipakai adalah,Stack untuk semua node,Set atau struktur visited,Heap,Queue prioritas,Set atau struktur visited
+49,HOTS,Untuk menyimpan pohon ekspresi matematika struktur data yang paling sesuai adalah,Array,Graph,Tree,Queue,Tree
+50,HOTS,Jika sebuah hash function tidak meratakan distribusi key maka konsekuensi utamanya adalah,Waktu akses selalu O satu,Kinerja hash table turun karena banyak kolisi,Memori tidak dapat dialokasikan,List menjadi selalu kosong,Kinerja hash table turun karena banyak kolisi
